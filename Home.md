@@ -1,6 +1,6 @@
 Welcome to the TheGyphtToken wiki!
 
-GYPHT want to give you more time, The best asset we have.
+GYPHT seeks to give you optimal use of your time, The best asset we have.  
 
 Achieving financial independence will allow for a better consideration of how to spend your time.  Too much time is spent on seeking relief of financial burdens.  Accomplishing a state of financial freedom will provide relief from the restraints of finances that demand time.  Allocation of time is very important.  The quality of the time spent is very important.  The quality of time spent is suffering from a financial shadow that lurks in our consciousness if indeed we are in financial indebtedness.  
 
