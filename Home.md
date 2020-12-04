@@ -1,0 +1,3 @@
+Welcome to the TheGyphtToken wiki!
+
+Every person has the asset of time.  How you choose to spend your time produces results consistent with the orientation of the determinant factors.  In other words, a product is formed from the sum of its parts.  What is your goal? What do you wish to achieve?  Defining the endpoint will then allow for a further analysis of the factors involved and the details of the process.  Refining the process allows for an improved position approaching the matter with a structured plan in place.  GYPHT seeks to aide in preparing the way with intentional deliberate purpose to achieve a goal.  Such a state of preparation should allow for a confident assault strike to achieve success.
